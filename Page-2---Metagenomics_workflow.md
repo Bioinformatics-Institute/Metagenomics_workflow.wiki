@@ -1,25 +1,27 @@
-2 - Set up of some basic variables for the workflow
+# **2 - Set up of some basic variables for the workflow**
 
 The first thing we will do is enter into QIIME's virtual environment
 While we won't be performing much analysis with QIIME this allows us to use scripts from QIIME later in the analysis
 
-#source /home/qiime/qiime-current/activate.sh
+`#source /home/qiime/qiime-current/activate.sh`
 
-Now your screen should have "(venv)" on the left hand side of the command line
-This indicates that QIIME is running and ready to go if we need it
+Now your screen should have "(venv)" on the left hand side of the command line.
 
-Let's set some variables. This will make our code look sexier in later steps and save our fingers from typing
-Bioinformaticians are lazy and like to use variables as much as possible
+This indicates that QIIME is running and any of the scripts within it are ready to go when we need them
 
-Refer to TopHat manual and tutorial for a more detailed explanation:
 
-    https://ccb.jhu.edu/software/tophat/manual.shtml
-    https://ccb.jhu.edu/software/tophat/tutorial.shtml
+Let's set some variables. This will make our code look sexier in later steps and also save our fingers from typing repetitively
+Bioinformaticians are lazy and like to use variables as much as possible when performing an extended workflow or analysis
 
-TopHat2 basic usage:
+`#Directories`  
+`HELPERDIR='/archive/auckland_qc/QC_scripts/USEARCH_pipeline/helper-code-for-uparse-master/'`   
+`USEARCHDIR='/archive/auckland_qc/QC_scripts/USEARCH_pipeline/python_scripts/'`   
+`Output=vsearch_metagenomics_$(date | sed -e 's/ /_/g')`   
+`dataDIR=/home/cawthron/`   
+`Chimera_database=/databases/mothur_reference/silva.eukarya/nogap.eukarya.fasta`   
+`Taxonomy_database=/databases/mothur_reference/silva.eukarya/nogap.eukarya.fasta`    
+`Taxonomy_reference=/databases/mothur_reference/silva.eukarya/silva.eukarya.silva.tax`   
 
-#tophat2 [options] <bowtie_index> <lane1_reads1[,lane2_reads1,...]> <lane1_reads2[,lane2_reads2,...]>
 
-Extra options specified below:
 
-    '-p 2' tells TopHat to use 2 CPUs for bowtie alignments
+
