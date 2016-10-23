@@ -11,4 +11,4 @@ This tutorial will stay online on github for review later
 
 This tutorial and any slides/scripts accompanying it were originally developed by Luke Boyle and Vick Fan for The Cawthron Institute. This material was first used on 25th Oct 2016
 
-Any correspondence can be directed to luke.boyle@auckland.ac.nz or v.fan@auckland.ac.nz
+Any correspondence can be directed to Luke Boyle <luke.boyle@auckland.ac.nz> or Vicky Fan <v.fan@auckland.ac.nz>
