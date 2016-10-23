@@ -3,7 +3,7 @@
 The first thing we will do is enter into QIIME's virtual environment
 While we won't be performing much analysis with QIIME this allows us to use scripts from QIIME later in the analysis
 
-`#source /home/qiime/qiime-current/activate.sh`
+`source /home/qiime/qiime-current/activate.sh`
 
 Now your screen should have "(venv)" on the left hand side of the command line.
 
