@@ -16,13 +16,13 @@ Bioinformaticians are lazy and like to use variables as much as possible when pe
 The code below would be how I set them up. When you do it, the paths will need to be customized to suit your paths.
 
 `#Directories`  
-`HELPERDIR='/archive/auckland_qc/QC_scripts/USEARCH_pipeline/helper-code-for-uparse-master/'`   
-`USEARCHDIR='/archive/auckland_qc/QC_scripts/USEARCH_pipeline/python_scripts/'`   
+`HELPERDIR='/home/Cawthron/Desktop/Workshop_files/helper-code-for-uparse-master'`   
+`USEARCHDIR='/home/Cawthron/Desktop/Workshop_files/python_scripts'`   
 `Output=vsearch_metagenomics_$(date | sed -e 's/ /_/g')`   
-`dataDIR=/home/cawthron/`   
-`Chimera_database=/databases/mothur_reference/silva.eukarya/nogap.eukarya.fasta`   
-`Taxonomy_database=/databases/mothur_reference/silva.eukarya/nogap.eukarya.fasta`    
-`Taxonomy_reference=/databases/mothur_reference/silva.eukarya/silva.eukarya.silva.tax`   
+`dataDIR=/home/Desktop/Cawthron/Worshop_files/SCE`   
+`Chimera_database=/home/Cawthron/Desktop/Workshop_files/databases/pr2/gb203_pr2_nogap.fasta`   
+`Taxonomy_database=/home/Cawthron/Desktop/Workshop_files/databases/pr2/gb203_pr2_nogap.fasta`    
+`Taxonomy_reference=/home/Cawthron/Desktop/Workshop_files/databases/pr2/gb203_taxo_qiime.txt`   
 
 
 
