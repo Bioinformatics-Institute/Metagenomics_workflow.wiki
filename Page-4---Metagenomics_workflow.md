@@ -49,8 +49,11 @@ vsearch -fastq_mergepairs $R1 -reverse $R2 -fastqout $WORKDIR/mergedFastq/$SAMPL
 This part of the code is the merging section. We call the function "vsearch fastq_mergepairs" which is a function to merge paired reads, as the name suggests.   
 We pass some parameters to the function, $R1 and $R2 represent our reads. These variables come from the loop and from the string manipulation above. You can also just give the files as absolute or relative paths, e.g. "...mergepairs ./fileq.fq ./file2.fq ..."   
 "-fastqout" tells vsearch to output the results in fastq format. This means the quality information is kept. Because we haven't done any cleaning yet we want to preserve this information, but if your reads had all been pre-processed then you could output in fasta format, which is simpler.   
-"-fastq_truncqual" will remove any reads which have a phred score of 3 or below. This is a very low number and no reads should be coming off the machine at quality this low, but it's a good option to include.   
+
+"-fastq_truncqual" will remove any reads which have a phred score of 3 or below. This is a very low number and no reads should be coming off the machine at quality this low, but it's a good option to include.  
+ 
 "-fastq_minmergelen" is setting the minimum read length AFTER merging to allow a read to be kept. Anything merging with a total length below this will be removed from the data set. 
+
 "-eetabbedout" is the error and statistics file generated and we are directing it with this option. Most of the time this file isn't important but if something goes wrong it will help you identify the cause of any problems you're seeing.    
 
 Other options we could have used include - 
