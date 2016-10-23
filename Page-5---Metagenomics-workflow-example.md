@@ -12,6 +12,8 @@ Quality checking is always recommended and there are 2 different ways to do it.
 
 The decision on which way to do it is always up to you. What would I usually do? - I prefer the second way for the shorter time frame and reduced coding.  
 
+Below is code to perform quality checking with vsearch using the -fastq_filter function
+
 ```
 for i in $WORKDIR/mergedFastq/*.fq    
 do    
@@ -20,3 +22,10 @@ OUT=${IN%.fq}.fasta
 vsearch -fastq_filter $IN -fastq_maxee 1.0 -fastaout $OUT --notrunclabels --log $WORKDIR/logsfastq_filter.log;		   		
 done    
 ```
+
+Let's go through it in small chunks
+
+```
+for i in $WORKDIR/mergedFastq/*.fq    
+```
+
