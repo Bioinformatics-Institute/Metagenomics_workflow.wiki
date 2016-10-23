@@ -10,8 +10,8 @@ Now your screen should have "(venv)" on the left hand side of the command line.
 This indicates that QIIME is running and any of the scripts within it are ready to go when we need them
 
 
-Let's set some variables. This will make our code look sexier in later steps and also save our fingers from typing repetitively
-Bioinformaticians are lazy and like to use variables as much as possible when performing an extended workflow or analysis
+Let's set some variables. This will make our code look sexier in later steps, help prevent errors, and also save our fingers from typing repetitively as 
+Bioinformaticians are lazy, and like to use variables as much as possible when performing an extended workflow or analysis.
 
 The code below would be how I set them up. When you do it, the paths will need to be customized to suit your paths.
 
