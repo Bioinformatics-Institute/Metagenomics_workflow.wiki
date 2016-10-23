@@ -1,5 +1,4 @@
-Welcome to the Metagenomics_workflow wiki!
-###Welcome to Winter Bootcamp: Transcriptomics
+# Welcome to the Metagenomics_workflow wiki!
 
 In this workshop, we will go through a typical workflow analysis by NZGL to go from raw fastq files to an OTU table!
 We will:
