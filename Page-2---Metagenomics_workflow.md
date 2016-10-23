@@ -13,6 +13,8 @@ This indicates that QIIME is running and any of the scripts within it are ready 
 Let's set some variables. This will make our code look sexier in later steps and also save our fingers from typing repetitively
 Bioinformaticians are lazy and like to use variables as much as possible when performing an extended workflow or analysis
 
+The code below would be how I set them up. When you do it, the paths will need to be customized to suit your paths.
+
 `#Directories`  
 `HELPERDIR='/archive/auckland_qc/QC_scripts/USEARCH_pipeline/helper-code-for-uparse-master/'`   
 `USEARCHDIR='/archive/auckland_qc/QC_scripts/USEARCH_pipeline/python_scripts/'`   
