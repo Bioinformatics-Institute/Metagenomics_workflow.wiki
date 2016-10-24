@@ -40,7 +40,7 @@ Much like in the previous example we want to use variables to make our code read
 
 The second line takes the "$IN" file and uses it to create a new variable "$OUT". This "$OUT" variable is going to represent the output file name from this command. We once again are using string substitution to change the file name. During quality checking the file goes from fastq to fasta because once a read passes the quality checking the line containing the quality information is deleted. Therefore, we are taking the original file name and replacing .fq with .fasta to make this change clear. 
 
-E.g. $IN = "read1.fq" -> $OUT = read1.fasta
+E.g. $IN = "sample1.fq" -> $OUT = sample1.fasta
 
 ```
 vsearch -fastq_filter $IN -fastq_maxee 1.0 -fastaout $OUT --notrunclabels --log $WORKDIR/logsfastq_filter.log;
