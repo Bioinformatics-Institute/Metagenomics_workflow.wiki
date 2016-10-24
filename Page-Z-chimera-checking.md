@@ -3,7 +3,7 @@
 Now we have OTU's which have been built from small sequences and we want to be sure that each OTU represents an actual seqeunce from one "species" not just a random shuffling of sequences which have been broken up. The code is presented below
 
 ```
-vsearch --uchime_ref $WORKDIR/rep_set.fa --chimeras $WORKDIR/chimeras.fa --nonchimeras $WORKDIR/no_chimera_rep_set.fa --sizeout --db /databases/mothur_reference/silva.eukarya/nogap.eukarya.fasta --notrunclabels --log $WORKDIR/logs/chimeras.log
+vsearch --uchime_ref $WORKDIR/rep_set.fa --chimeras $WORKDIR/chimeras.fa --nonchimeras $WORKDIR/no_chimera_rep_set.fa --sizeout --db /home/Cawthron/Desktop/Workshop_files/databases/pr2/gb203_pr2_nogap.fasta --notrunclabels --log $WORKDIR/logs/chimeras.log
 ```
 
 "vsearch --uchime_ref $WORKDIR/rep_set.fa" - Call to the function and input file
@@ -14,7 +14,7 @@ vsearch --uchime_ref $WORKDIR/rep_set.fa --chimeras $WORKDIR/chimeras.fa --nonch
 
 "--sizeout" - Keep the size of the cluster in the heading of the sequence. Similar to earlier, may be used in later functions so worth keeping this information.
 
-"--db /databases/mothur_reference/silva.eukarya/nogap.eukarya.fasta" - This is our fasta database of expected sequences. It is used as the check for chimeras. Any sequences which hit multiple parts of this database will be considered to be a chimera. 
+"--db /home/Cawthron/Desktop/Workshop_files/databases/pr2/gb203_pr2_nogap.fasta" - This is our fasta database of expected sequences. It is used as the check for chimeras. Any sequences which hit multiple parts of this database will be considered to be a chimera. 
 
 Log and no trunc labels are the same as usual
 
