@@ -1,7 +1,7 @@
 # Mapping reads to clusters
 
 This step is working towards having an OTU table with abundances by re-mapping our reads to the list of OTU's.    
-It is taking seqs_filt.fa, which is our cleaned + merged reads, and using a global alignment algorithm to map the reads to the new OTU's. This way we can estimate abundances of reads per OTU.
+It is taking seqs_filt.fa, which is our cleaned & reads, and using a global alignment algorithm to map the reads to the new OTU's. This way we can estimate abundances of reads per OTU.
 
 ```
 vsearch -usearch_global $WORKDIR/seqs_filt.fa -db $WORKDIR/rep_set_numbered.fa -id 0.97 -strand plus -uc $WORKDIR/readmap.uc --notrunclabels --log $WORKDIR/logs/map_reads_to_clusters.log
