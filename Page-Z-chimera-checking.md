@@ -23,3 +23,11 @@ Other options to consider?
 You can change your chimera database, the database we're using is the same as the one used to assign taxonomy later. 
 
 "--threads" - This process can be multithreaded, as it is made up of many different individual questions so use this option to maximize efficiency. 
+
+Some minor formatting with a helper script. 
+
+```
+python2.7 $USEARCHDIR/fasta_number.py $WORKDIR/no_chimera_rep_set.fa "OTU_" > $WORKDIR/rep_set_numbered.fa
+```
+
+This uses another Python helper script to assign each sequence a label corresponding to "OTU_X" making identification easier later and helping to provide meaning to the sequences. 
