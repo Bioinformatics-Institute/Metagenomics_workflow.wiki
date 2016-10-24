@@ -1,6 +1,6 @@
 # De-replicating our set of sequences
 
-De-replicating the set of sequences is crucial to allow any analysis to actually proceed. Clustering and assigning taxonomy is a hugely computational intensive task when only working with a small set of sequences. Trying to perform these steps on our full set of sequences is a bad idea. De-replication also prevents lots of repetition in the data set. This won't affect later analysis because we are only trying to identify what is in our samples right now, not quantify the abundances. 
+De-replicating the set of sequences is crucial to allow any analysis to actually proceed. Clustering and assigning taxonomy is a hugely computational intensive task even when only working with a small set of sequences. Trying to perform these steps on our full set of sequences is a bad idea. De-replication also prevents lots of repetition in the data set. This won't affect later analysis because we are only trying to identify what is in our samples right now, not quantify the abundances. 
 
 Below is the full code we would use to perform de-replication.
 
