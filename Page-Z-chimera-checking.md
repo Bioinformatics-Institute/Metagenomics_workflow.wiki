@@ -1,6 +1,6 @@
 # Chimera checking
 
-Now we have OTU's which have been built from small sequences and we want to be sure that each OTU represents an actual seqeunce from one "species" not just a random shuffling of sequences which have been broken up. Code below
+Now we have OTU's which have been built from small sequences and we want to be sure that each OTU represents an actual seqeunce from one "species" not just a random shuffling of sequences which have been broken up. The code is presented below
 
 ```
 vsearch --uchime_ref $WORKDIR/rep_set.fa --chimeras $WORKDIR/chimeras.fa --nonchimeras $WORKDIR/no_chimera_rep_set.fa --sizeout --db /databases/mothur_reference/silva.eukarya/nogap.eukarya.fasta --notrunclabels --log $WORKDIR/logs/chimeras.log
