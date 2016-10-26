@@ -10,6 +10,13 @@ Uni18SR-euk	GRCGGTATCTRATCGYCTT
 To run fastq-multx on multiple reads at the same time, run:
 
 ```
+# split pooled samples by using their barcode sequence
+splitFiles="fqMultx"
+mkdir -p $splitFiles
+
+# run fastq-multx reading the primer sequences from the file barcodes.txt
+# allow 2 missmatches
+
 # to run on multiple files in the directory
 # extract only the R1 of the pair
 for fqfileR1 in *R1_001.fastq
