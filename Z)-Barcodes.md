@@ -18,10 +18,10 @@ do
     fqfileR2=`echo $fqfileR1 | sed s/_R1_/_R2_/`
     
     echo "processing $fqfileR1"
-    fastq-multx -B primers.txt $fqfileR1 -m 2 -o $splitFiles/%_$fqfileR1 -x
+    fastq-multx -B barcodes.txt $fqfileR1 -m 2 -o $splitFiles/%_$fqfileR1 -x
 
     echo "processing $fqfileR2"
-    fastq-multx -B primers.txt $fqfileR2 -m 2 -o $splitFiles/%_$fqfileR2 -x
+    fastq-multx -B barcodes.txt $fqfileR2 -m 2 -o $splitFiles/%_$fqfileR2 -x
 
 done 
 ```
